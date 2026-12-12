@@ -15,6 +15,7 @@
 <a href="mailto:srinidhir.cs24@bitsathy.ac.in"><strong>Email</strong></a>
 &nbsp;&nbsp;·&nbsp;&nbsp;
 <a href="https://github.com/Srinidhi-111"><strong>GitHub</strong></a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
 <a href="https://srinidhi-111.github.io"><strong>Portfolio</strong></a>
 &nbsp;&nbsp;·&nbsp;&nbsp;
 </div>
