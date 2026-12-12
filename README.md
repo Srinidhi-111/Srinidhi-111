@@ -9,7 +9,7 @@
 <br/>
 
 <div align="center">
-
+&nbsp;&nbsp;·&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/srinidhi-rajesh-kanna-b39150339/"><strong>LinkedIn</strong></a>
 &nbsp;&nbsp;·&nbsp;&nbsp;
 <a href="mailto:srinidhir.cs24@bitsathy.ac.in"><strong>Email</strong></a>
